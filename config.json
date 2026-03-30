@@ -1,0 +1,9 @@
+{
+    "gpu_memory_limit_mb": 4000,
+    "cpu_limit_cores": 10,
+    "storage_path": "/data/shared",
+    "storage_limit_gb": 20,
+    "check_interval_seconds": 60,
+    "heartbeat_interval_minutes": 30,
+    "report_time": "21:00"
+}
